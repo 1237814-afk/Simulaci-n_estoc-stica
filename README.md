@@ -1,3 +1,24 @@
+## Proyecto final: Simulación Monte Carlo de entregas a domicilio
+
+[Consultar notebook ejecutado](./Proyecto_Final_Monte_Carlo_Entregas_JGamero.ipynb)
+
+**Objetivo:** evaluar el tiempo total de entrega y la probabilidad de
+superar 45 minutos mediante un modelo con preparación, distancia,
+velocidad efectiva y demoras adicionales.
+
+Se simulan 10 000 pedidos por escenario con semilla 42. Se comparan
+condiciones base, congestión y preparación mejorada, y se incluyen
+comparaciones pareadas, verificación teórica, convergencia Monte Carlo
+y sensibilidad de preparación y velocidad.
+
+Los datos y parámetros son ilustrativos.
+
+**Ejecución:** abrir el notebook en Google Colab y seleccionar
+“Entorno de ejecución → Ejecutar todas”.
+
+**Dependencias:** Python, NumPy, pandas, Matplotlib y SciPy.
+No se requieren archivos de datos externos.
+
 # Estimación bayesiana del riesgo de retraso en entregas a domicilio
 
 [Tarea 2 — Notebook ejecutado](./Tarea_2_MCMC_Tiempos_de_Entrega.ipynb)
